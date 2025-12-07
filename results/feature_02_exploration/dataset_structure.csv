@@ -1,0 +1,664 @@
+sentence,signer,num_frames,path
+He is going into the room,7,35,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/He is going into the room/7
+He is going into the room,6,32,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/He is going into the room/6
+He is going into the room,1,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/He is going into the room/1
+He is going into the room,4,31,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/He is going into the room/4
+He is going into the room,3,36,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/He is going into the room/3
+He is going into the room,2,20,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/He is going into the room/2
+He is going into the room,5,40,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/He is going into the room/5
+This place is beautiful,7,46,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/This place is beautiful/7
+This place is beautiful,6,39,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/This place is beautiful/6
+This place is beautiful,1,31,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/This place is beautiful/1
+This place is beautiful,4,40,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/This place is beautiful/4
+This place is beautiful,3,20,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/This place is beautiful/3
+This place is beautiful,2,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/This place is beautiful/2
+This place is beautiful,5,52,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/This place is beautiful/5
+are you free today,7,48,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/are you free today/7
+are you free today,6,34,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/are you free today/6
+are you free today,1,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/are you free today/1
+are you free today,4,32,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/are you free today/4
+are you free today,3,42,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/are you free today/3
+are you free today,2,12,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/are you free today/2
+are you free today,5,40,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/are you free today/5
+are you hiding something,7,39,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/are you hiding something/7
+are you hiding something,6,20,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/are you hiding something/6
+are you hiding something,1,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/are you hiding something/1
+are you hiding something,4,36,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/are you hiding something/4
+are you hiding something,3,34,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/are you hiding something/3
+are you hiding something,2,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/are you hiding something/2
+are you hiding something,5,42,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/are you hiding something/5
+bring water for me,7,39,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/bring water for me/7
+bring water for me,6,40,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/bring water for me/6
+bring water for me,1,21,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/bring water for me/1
+bring water for me,4,37,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/bring water for me/4
+bring water for me,3,47,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/bring water for me/3
+bring water for me,2,21,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/bring water for me/2
+bring water for me,5,36,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/bring water for me/5
+can i help you,7,28,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/can i help you/7
+can i help you,6,26,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/can i help you/6
+can i help you,1,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/can i help you/1
+can i help you,4,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/can i help you/4
+can i help you,3,31,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/can i help you/3
+can i help you,2,15,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/can i help you/2
+can i help you,5,29,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/can i help you/5
+can you repeat that please,7,44,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/can you repeat that please/7
+can you repeat that please,6,41,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/can you repeat that please/6
+can you repeat that please,1,41,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/can you repeat that please/1
+can you repeat that please,4,37,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/can you repeat that please/4
+can you repeat that please,3,44,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/can you repeat that please/3
+can you repeat that please,2,11,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/can you repeat that please/2
+can you repeat that please,5,40,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/can you repeat that please/5
+comb your hair,7,23,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/comb your hair/7
+comb your hair,6,23,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/comb your hair/6
+comb your hair,1,18,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/comb your hair/1
+comb your hair,4,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/comb your hair/4
+comb your hair,3,20,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/comb your hair/3
+comb your hair,2,13,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/comb your hair/2
+comb your hair,5,32,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/comb your hair/5
+congratulations,7,24,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/congratulations/7
+congratulations,6,17,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/congratulations/6
+congratulations,1,14,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/congratulations/1
+congratulations,4,17,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/congratulations/4
+congratulations,3,15,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/congratulations/3
+congratulations,2,14,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/congratulations/2
+congratulations,5,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/congratulations/5
+could you please talk slower,7,57,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/could you please talk slower/7
+could you please talk slower,6,46,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/could you please talk slower/6
+could you please talk slower,1,31,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/could you please talk slower/1
+could you please talk slower,4,42,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/could you please talk slower/4
+could you please talk slower,3,48,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/could you please talk slower/3
+could you please talk slower,2,21,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/could you please talk slower/2
+could you please talk slower,5,48,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/could you please talk slower/5
+do me a favour,7,28,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/do me a favour/7
+do me a favour,6,25,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/do me a favour/6
+do me a favour,1,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/do me a favour/1
+do me a favour,4,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/do me a favour/4
+do me a favour,3,20,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/do me a favour/3
+do me a favour,2,15,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/do me a favour/2
+do me a favour,5,31,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/do me a favour/5
+do not abuse him,7,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/do not abuse him/7
+do not abuse him,6,19,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/do not abuse him/6
+do not abuse him,1,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/do not abuse him/1
+do not abuse him,3,21,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/do not abuse him/3
+do not abuse him,2,9,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/do not abuse him/2
+do not abuse him,5,27,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/do not abuse him/5
+do not be stubborn,6,34,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/do not be stubborn/6
+do not be stubborn,1,28,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/do not be stubborn/1
+do not be stubborn,4,36,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/do not be stubborn/4
+do not be stubborn,3,20,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/do not be stubborn/3
+do not be stubborn,2,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/do not be stubborn/2
+do not be stubborn,5,43,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/do not be stubborn/5
+do not hurt me,7,32,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/do not hurt me/7
+do not hurt me,6,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/do not hurt me/6
+do not hurt me,1,20,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/do not hurt me/1
+do not hurt me,4,23,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/do not hurt me/4
+do not hurt me,3,28,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/do not hurt me/3
+do not hurt me,2,14,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/do not hurt me/2
+do not hurt me,5,20,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/do not hurt me/5
+do not make me angry,7,38,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/do not make me angry/7
+do not make me angry,6,39,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/do not make me angry/6
+do not make me angry,1,31,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/do not make me angry/1
+do not make me angry,4,40,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/do not make me angry/4
+do not make me angry,3,20,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/do not make me angry/3
+do not make me angry,2,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/do not make me angry/2
+do not make me angry,5,44,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/do not make me angry/5
+do not take it to the heart,7,45,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/do not take it to the heart/7
+do not take it to the heart,6,46,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/do not take it to the heart/6
+do not take it to the heart,1,31,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/do not take it to the heart/1
+do not take it to the heart,4,49,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/do not take it to the heart/4
+do not take it to the heart,3,20,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/do not take it to the heart/3
+do not take it to the heart,2,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/do not take it to the heart/2
+do not take it to the heart,5,50,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/do not take it to the heart/5
+do not worry,7,24,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/do not worry/7
+do not worry,6,21,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/do not worry/6
+do not worry,1,18,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/do not worry/1
+do not worry,4,24,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/do not worry/4
+do not worry,3,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/do not worry/3
+do not worry,2,18,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/do not worry/2
+do not worry,5,23,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/do not worry/5
+do you need something,7,57,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/do you need something/7
+do you need something,6,59,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/do you need something/6
+do you need something,1,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/do you need something/1
+do you need something,4,20,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/do you need something/4
+do you need something,2,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/do you need something/2
+do you need something,5,64,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/do you need something/5
+go and sleep,7,37,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/go and sleep/7
+go and sleep,6,41,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/go and sleep/6
+go and sleep,1,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/go and sleep/1
+go and sleep,4,28,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/go and sleep/4
+go and sleep,3,20,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/go and sleep/3
+go and sleep,2,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/go and sleep/2
+go and sleep,5,37,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/go and sleep/5
+had your food,7,24,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/had your food/7
+had your food,6,21,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/had your food/6
+had your food,1,13,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/had your food/1
+had your food,4,20,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/had your food/4
+had your food,3,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/had your food/3
+had your food,2,13,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/had your food/2
+had your food,5,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/had your food/5
+he came by train,7,27,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/he came by train/7
+he came by train,6,23,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/he came by train/6
+he came by train,1,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/he came by train/1
+he came by train,4,21,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/he came by train/4
+he came by train,3,19,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/he came by train/3
+he came by train,2,12,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/he came by train/2
+he came by train,5,25,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/he came by train/5
+he is on the way,7,73,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/he is on the way/7
+he is on the way,6,94,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/he is on the way/6
+he is on the way,1,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/he is on the way/1
+he is on the way,3,19,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/he is on the way/3
+he is on the way,2,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/he is on the way/2
+he is on the way,5,91,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/he is on the way/5
+he she is my friend,7,39,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/he she is my friend/7
+he she is my friend,6,32,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/he she is my friend/6
+he she is my friend,1,31,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/he she is my friend/1
+he she is my friend,4,20,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/he she is my friend/4
+he she is my friend,3,37,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/he she is my friend/3
+he she is my friend,2,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/he she is my friend/2
+he she is my friend,5,34,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/he she is my friend/5
+help me,7,40,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/help me/7
+help me,6,29,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/help me/6
+help me,1,11,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/help me/1
+help me,4,34,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/help me/4
+help me,3,42,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/help me/3
+help me,2,11,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/help me/2
+help me,5,31,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/help me/5
+hi how are you,7,45,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/hi how are you/7
+hi how are you,6,37,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/hi how are you/6
+hi how are you,1,41,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/hi how are you/1
+hi how are you,4,42,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/hi how are you/4
+hi how are you,3,63,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/hi how are you/3
+hi how are you,2,31,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/hi how are you/2
+hi how are you,5,44,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/hi how are you/5
+how are things,7,147,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/how are things/7
+how are things,6,131,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/how are things/6
+how are things,1,80,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/how are things/1
+how are things,3,20,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/how are things/3
+how are things,2,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/how are things/2
+how are things,5,119,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/how are things/5
+how can i help you,7,54,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/how can i help you/7
+how can i help you,6,37,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/how can i help you/6
+how can i help you,1,21,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/how can i help you/1
+how can i help you,4,35,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/how can i help you/4
+how can i help you,3,37,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/how can i help you/3
+how can i help you,2,11,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/how can i help you/2
+how can i help you,5,39,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/how can i help you/5
+how can i trust you,7,47,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/how can i trust you/7
+how can i trust you,6,51,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/how can i trust you/6
+how can i trust you,1,31,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/how can i trust you/1
+how can i trust you,4,40,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/how can i trust you/4
+how can i trust you,3,20,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/how can i trust you/3
+how can i trust you,2,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/how can i trust you/2
+how can i trust you,5,63,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/how can i trust you/5
+how dare you,7,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/how dare you/7
+how dare you,6,19,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/how dare you/6
+how dare you,1,13,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/how dare you/1
+how dare you,4,19,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/how dare you/4
+how dare you,3,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/how dare you/3
+how dare you,2,24,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/how dare you/2
+how dare you,5,23,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/how dare you/5
+how old are you,7,45,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/how old are you/7
+how old are you,6,35,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/how old are you/6
+how old are you,1,21,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/how old are you/1
+how old are you,4,39,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/how old are you/4
+how old are you,3,44,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/how old are you/3
+how old are you,2,21,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/how old are you/2
+how old are you,5,33,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/how old are you/5
+i am (age),7,35,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am (age)/7
+i am (age),6,27,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am (age)/6
+i am (age),1,21,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am (age)/1
+i am (age),4,26,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am (age)/4
+i am (age),3,30,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am (age)/3
+i am (age),5,29,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am (age)/5
+i am afraid of that,7,33,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am afraid of that/7
+i am afraid of that,6,31,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am afraid of that/6
+i am afraid of that,1,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am afraid of that/1
+i am afraid of that,4,34,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am afraid of that/4
+i am afraid of that,3,20,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am afraid of that/3
+i am afraid of that,2,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am afraid of that/2
+i am afraid of that,5,42,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am afraid of that/5
+i am crying,7,28,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am crying/7
+i am crying,6,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am crying/6
+i am crying,1,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am crying/1
+i am crying,4,31,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am crying/4
+i am crying,3,23,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am crying/3
+i am crying,2,20,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am crying/2
+i am crying,5,27,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am crying/5
+i am feeling bored,7,29,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am feeling bored/7
+i am feeling bored,6,34,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am feeling bored/6
+i am feeling bored,1,20,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am feeling bored/1
+i am feeling bored,4,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am feeling bored/4
+i am feeling bored,3,28,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am feeling bored/3
+i am feeling bored,2,29,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am feeling bored/2
+i am feeling bored,5,35,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am feeling bored/5
+i am feeling cold,7,23,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am feeling cold/7
+i am feeling cold,6,23,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am feeling cold/6
+i am feeling cold,1,15,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am feeling cold/1
+i am feeling cold,4,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am feeling cold/4
+i am feeling cold,3,21,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am feeling cold/3
+i am feeling cold,2,15,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am feeling cold/2
+i am feeling cold,5,23,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am feeling cold/5
+i am fine. thank you sir,7,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am fine. thank you sir/7
+i am fine. thank you sir,6,17,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am fine. thank you sir/6
+i am fine. thank you sir,1,13,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am fine. thank you sir/1
+i am fine. thank you sir,4,18,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am fine. thank you sir/4
+i am fine. thank you sir,3,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am fine. thank you sir/3
+i am fine. thank you sir,2,9,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am fine. thank you sir/2
+i am fine. thank you sir,5,23,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am fine. thank you sir/5
+i am hungry,7,42,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am hungry/7
+i am hungry,6,42,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am hungry/6
+i am hungry,1,21,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am hungry/1
+i am hungry,4,43,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am hungry/4
+i am hungry,3,51,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am hungry/3
+i am hungry,2,21,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am hungry/2
+i am hungry,5,40,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am hungry/5
+i am in dilemma what to do,7,39,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am in dilemma what to do/7
+i am in dilemma what to do,6,52,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am in dilemma what to do/6
+i am in dilemma what to do,1,35,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am in dilemma what to do/1
+i am in dilemma what to do,4,42,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am in dilemma what to do/4
+i am in dilemma what to do,3,20,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am in dilemma what to do/3
+i am in dilemma what to do,2,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am in dilemma what to do/2
+i am in dilemma what to do,5,50,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am in dilemma what to do/5
+i am not really sure,7,38,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am not really sure/7
+i am not really sure,6,33,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am not really sure/6
+i am not really sure,1,31,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am not really sure/1
+i am not really sure,4,32,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am not really sure/4
+i am not really sure,3,40,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am not really sure/3
+i am not really sure,2,21,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am not really sure/2
+i am not really sure,5,42,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am not really sure/5
+i am really grateful,7,54,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am really grateful/7
+i am really grateful,6,44,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am really grateful/6
+i am really grateful,1,31,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am really grateful/1
+i am really grateful,4,39,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am really grateful/4
+i am really grateful,3,53,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am really grateful/3
+i am really grateful,2,21,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am really grateful/2
+i am really grateful,5,48,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am really grateful/5
+i am sitting in the class,7,37,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am sitting in the class/7
+i am sitting in the class,6,37,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am sitting in the class/6
+i am sitting in the class,1,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am sitting in the class/1
+i am sitting in the class,4,33,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am sitting in the class/4
+i am sitting in the class,3,31,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am sitting in the class/3
+i am sitting in the class,2,12,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am sitting in the class/2
+i am sitting in the class,5,36,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am sitting in the class/5
+i am so sorry to hear that,7,19,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am so sorry to hear that/7
+i am so sorry to hear that,6,19,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am so sorry to hear that/6
+i am so sorry to hear that,1,13,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am so sorry to hear that/1
+i am so sorry to hear that,4,15,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am so sorry to hear that/4
+i am so sorry to hear that,3,20,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am so sorry to hear that/3
+i am so sorry to hear that,2,6,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am so sorry to hear that/2
+i am so sorry to hear that,5,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am so sorry to hear that/5
+i am suffering from fever,7,29,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am suffering from fever/7
+i am suffering from fever,6,30,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am suffering from fever/6
+i am suffering from fever,1,16,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am suffering from fever/1
+i am suffering from fever,4,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am suffering from fever/4
+i am suffering from fever,3,29,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am suffering from fever/3
+i am suffering from fever,2,16,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am suffering from fever/2
+i am suffering from fever,5,29,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am suffering from fever/5
+i am tired,7,32,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am tired/7
+i am tired,6,21,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am tired/6
+i am tired,1,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am tired/1
+i am tired,4,27,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am tired/4
+i am tired,3,19,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am tired/3
+i am tired,2,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am tired/2
+i am tired,5,29,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am tired/5
+i am very happy,7,27,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am very happy/7
+i am very happy,6,19,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am very happy/6
+i am very happy,1,19,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am very happy/1
+i am very happy,3,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am very happy/3
+i am very happy,2,13,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am very happy/2
+i am very happy,5,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i am very happy/5
+i can not help you there,7,52,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i can not help you there/7
+i can not help you there,6,35,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i can not help you there/6
+i can not help you there,1,41,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i can not help you there/1
+i can not help you there,4,38,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i can not help you there/4
+i can not help you there,3,44,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i can not help you there/3
+i can not help you there,2,21,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i can not help you there/2
+i can not help you there,5,41,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i can not help you there/5
+i do not agree,7,30,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i do not agree/7
+i do not agree,6,25,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i do not agree/6
+i do not agree,1,18,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i do not agree/1
+i do not agree,4,24,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i do not agree/4
+i do not agree,3,23,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i do not agree/3
+i do not agree,2,12,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i do not agree/2
+i do not agree,5,25,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i do not agree/5
+i do not like it,7,26,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i do not like it/7
+i do not like it,6,25,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i do not like it/6
+i do not like it,1,20,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i do not like it/1
+i do not like it,4,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i do not like it/4
+i do not like it,3,27,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i do not like it/3
+i do not like it,2,14,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i do not like it/2
+i do not like it,5,25,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i do not like it/5
+i do not mean it,7,36,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i do not mean it/7
+i do not mean it,6,23,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i do not mean it/6
+i do not mean it,1,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i do not mean it/1
+i do not mean it,4,31,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i do not mean it/4
+i do not mean it,3,20,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i do not mean it/3
+i do not mean it,2,20,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i do not mean it/2
+i do not mean it,5,26,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i do not mean it/5
+i enjoyed a lot,7,25,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i enjoyed a lot/7
+i enjoyed a lot,6,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i enjoyed a lot/6
+i enjoyed a lot,1,20,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i enjoyed a lot/1
+i enjoyed a lot,4,19,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i enjoyed a lot/4
+i enjoyed a lot,3,24,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i enjoyed a lot/3
+i enjoyed a lot,2,14,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i enjoyed a lot/2
+i enjoyed a lot,5,29,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i enjoyed a lot/5
+i got hurt,7,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i got hurt/7
+i got hurt,6,17,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i got hurt/6
+i got hurt,1,14,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i got hurt/1
+i got hurt,4,17,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i got hurt/4
+i got hurt,3,18,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i got hurt/3
+i got hurt,2,10,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i got hurt/2
+i got hurt,5,19,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i got hurt/5
+i like you i love you,7,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i like you i love you/7
+i like you i love you,6,20,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i like you i love you/6
+i like you i love you,1,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i like you i love you/1
+i like you i love you,4,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i like you i love you/4
+i like you i love you,3,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i like you i love you/3
+i like you i love you,2,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i like you i love you/2
+i like you i love you,5,27,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i like you i love you/5
+i need water,7,53,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i need water/7
+i need water,6,54,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i need water/6
+i need water,1,31,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i need water/1
+i need water,4,40,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i need water/4
+i need water,3,50,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i need water/3
+i need water,2,31,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i need water/2
+i need water,5,43,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i need water/5
+i promise,7,21,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i promise/7
+i promise,6,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i promise/6
+i promise,1,12,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i promise/1
+i promise,4,25,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i promise/4
+i promise,3,20,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i promise/3
+i promise,2,12,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i promise/2
+i promise,5,20,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i promise/5
+i really appreciate it,7,42,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i really appreciate it/7
+i really appreciate it,6,37,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i really appreciate it/6
+i really appreciate it,1,31,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i really appreciate it/1
+i really appreciate it,4,40,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i really appreciate it/4
+i really appreciate it,3,47,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i really appreciate it/3
+i really appreciate it,2,20,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i really appreciate it/2
+i really appreciate it,5,38,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i really appreciate it/5
+i somehow got to know about it,7,28,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i somehow got to know about it/7
+i somehow got to know about it,6,33,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i somehow got to know about it/6
+i somehow got to know about it,1,23,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i somehow got to know about it/1
+i somehow got to know about it,4,24,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i somehow got to know about it/4
+i somehow got to know about it,3,27,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i somehow got to know about it/3
+i somehow got to know about it,2,12,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i somehow got to know about it/2
+i somehow got to know about it,5,34,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i somehow got to know about it/5
+i was stopped by some one,7,29,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i was stopped by some one/7
+i was stopped by some one,6,32,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i was stopped by some one/6
+i was stopped by some one,1,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i was stopped by some one/1
+i was stopped by some one,4,33,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i was stopped by some one/4
+i was stopped by some one,3,34,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i was stopped by some one/3
+i was stopped by some one,2,20,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i was stopped by some one/2
+i was stopped by some one,5,36,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/i was stopped by some one/5
+it does not make any difference to me,7,51,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/it does not make any difference to me/7
+it does not make any difference to me,6,49,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/it does not make any difference to me/6
+it does not make any difference to me,1,20,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/it does not make any difference to me/1
+it does not make any difference to me,4,63,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/it does not make any difference to me/4
+it does not make any difference to me,3,20,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/it does not make any difference to me/3
+it does not make any difference to me,2,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/it does not make any difference to me/2
+it does not make any difference to me,5,49,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/it does not make any difference to me/5
+it was nice chatting with you,7,54,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/it was nice chatting with you/7
+it was nice chatting with you,6,54,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/it was nice chatting with you/6
+it was nice chatting with you,1,41,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/it was nice chatting with you/1
+it was nice chatting with you,4,51,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/it was nice chatting with you/4
+it was nice chatting with you,3,52,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/it was nice chatting with you/3
+it was nice chatting with you,2,31,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/it was nice chatting with you/2
+it was nice chatting with you,5,51,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/it was nice chatting with you/5
+let him take time,7,25,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/let him take time/7
+let him take time,6,28,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/let him take time/6
+let him take time,1,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/let him take time/1
+let him take time,4,24,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/let him take time/4
+let him take time,3,19,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/let him take time/3
+let him take time,2,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/let him take time/2
+let him take time,5,33,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/let him take time/5
+my name is xxxxxxxx,7,35,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/my name is xxxxxxxx/7
+my name is xxxxxxxx,6,27,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/my name is xxxxxxxx/6
+my name is xxxxxxxx,1,31,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/my name is xxxxxxxx/1
+my name is xxxxxxxx,4,23,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/my name is xxxxxxxx/4
+my name is xxxxxxxx,3,36,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/my name is xxxxxxxx/3
+my name is xxxxxxxx,2,21,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/my name is xxxxxxxx/2
+my name is xxxxxxxx,5,29,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/my name is xxxxxxxx/5
+nice to meet you,6,38,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/nice to meet you/6
+nice to meet you,1,41,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/nice to meet you/1
+nice to meet you,4,45,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/nice to meet you/4
+nice to meet you,3,46,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/nice to meet you/3
+nice to meet you,2,21,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/nice to meet you/2
+nice to meet you,5,52,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/nice to meet you/5
+pour some more water into the glass,7,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/pour some more water into the glass/7
+pour some more water into the glass,6,21,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/pour some more water into the glass/6
+pour some more water into the glass,1,23,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/pour some more water into the glass/1
+pour some more water into the glass,4,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/pour some more water into the glass/4
+pour some more water into the glass,3,23,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/pour some more water into the glass/3
+pour some more water into the glass,2,18,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/pour some more water into the glass/2
+pour some more water into the glass,5,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/pour some more water into the glass/5
+prepare the bed,7,27,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/prepare the bed/7
+prepare the bed,6,25,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/prepare the bed/6
+prepare the bed,1,20,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/prepare the bed/1
+prepare the bed,4,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/prepare the bed/4
+prepare the bed,3,26,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/prepare the bed/3
+prepare the bed,2,17,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/prepare the bed/2
+prepare the bed,5,32,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/prepare the bed/5
+serve the food,7,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/serve the food/7
+serve the food,6,20,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/serve the food/6
+serve the food,1,15,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/serve the food/1
+serve the food,4,27,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/serve the food/4
+serve the food,3,24,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/serve the food/3
+serve the food,2,15,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/serve the food/2
+serve the food,5,31,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/serve the food/5
+shall we go outside,7,28,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/shall we go outside/7
+shall we go outside,6,23,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/shall we go outside/6
+shall we go outside,1,18,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/shall we go outside/1
+shall we go outside,4,25,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/shall we go outside/4
+shall we go outside,3,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/shall we go outside/3
+shall we go outside,2,13,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/shall we go outside/2
+shall we go outside,5,25,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/shall we go outside/5
+speak softly,7,20,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/speak softly/7
+speak softly,6,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/speak softly/6
+speak softly,1,8,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/speak softly/1
+speak softly,4,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/speak softly/4
+speak softly,3,23,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/speak softly/3
+speak softly,2,20,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/speak softly/2
+speak softly,5,26,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/speak softly/5
+take care of yourself,7,26,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/take care of yourself/7
+take care of yourself,6,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/take care of yourself/6
+take care of yourself,1,17,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/take care of yourself/1
+take care of yourself,4,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/take care of yourself/4
+take care of yourself,3,20,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/take care of yourself/3
+take care of yourself,2,12,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/take care of yourself/2
+take care of yourself,5,26,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/take care of yourself/5
+tell me truth,7,23,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/tell me truth/7
+tell me truth,6,21,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/tell me truth/6
+tell me truth,1,15,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/tell me truth/1
+tell me truth,3,20,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/tell me truth/3
+tell me truth,2,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/tell me truth/2
+tell me truth,5,24,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/tell me truth/5
+thank you so much,7,44,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/thank you so much/7
+thank you so much,6,31,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/thank you so much/6
+thank you so much,1,21,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/thank you so much/1
+thank you so much,4,40,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/thank you so much/4
+thank you so much,3,40,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/thank you so much/3
+thank you so much,2,21,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/thank you so much/2
+thank you so much,5,33,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/thank you so much/5
+that is so kind of you,7,40,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/that is so kind of you/7
+that is so kind of you,6,32,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/that is so kind of you/6
+that is so kind of you,1,31,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/that is so kind of you/1
+that is so kind of you,4,35,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/that is so kind of you/4
+that is so kind of you,3,47,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/that is so kind of you/3
+that is so kind of you,2,31,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/that is so kind of you/2
+that is so kind of you,5,38,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/that is so kind of you/5
+try to understand,7,40,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/try to understand/7
+try to understand,6,36,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/try to understand/6
+try to understand,1,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/try to understand/1
+try to understand,4,40,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/try to understand/4
+try to understand,3,19,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/try to understand/3
+try to understand,2,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/try to understand/2
+try to understand,5,38,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/try to understand/5
+turn on light turn off light,7,34,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/turn on light turn off light/7
+turn on light turn off light,6,28,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/turn on light turn off light/6
+turn on light turn off light,1,31,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/turn on light turn off light/1
+turn on light turn off light,4,31,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/turn on light turn off light/4
+turn on light turn off light,3,19,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/turn on light turn off light/3
+turn on light turn off light,2,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/turn on light turn off light/2
+turn on light turn off light,5,38,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/turn on light turn off light/5
+we are all with you,7,25,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/we are all with you/7
+we are all with you,6,28,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/we are all with you/6
+we are all with you,1,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/we are all with you/1
+we are all with you,4,23,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/we are all with you/4
+we are all with you,3,24,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/we are all with you/3
+we are all with you,2,15,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/we are all with you/2
+we are all with you,5,32,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/we are all with you/5
+wear the shirt,7,31,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/wear the shirt/7
+wear the shirt,6,33,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/wear the shirt/6
+wear the shirt,1,16,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/wear the shirt/1
+wear the shirt,4,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/wear the shirt/4
+wear the shirt,3,25,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/wear the shirt/3
+wear the shirt,2,16,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/wear the shirt/2
+wear the shirt,5,29,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/wear the shirt/5
+what are you doing,7,38,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/what are you doing/7
+what are you doing,6,40,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/what are you doing/6
+what are you doing,1,31,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/what are you doing/1
+what are you doing,4,38,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/what are you doing/4
+what are you doing,3,37,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/what are you doing/3
+what are you doing,2,21,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/what are you doing/2
+what are you doing,5,45,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/what are you doing/5
+what did you tell him,7,24,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/what did you tell him/7
+what did you tell him,6,24,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/what did you tell him/6
+what did you tell him,1,12,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/what did you tell him/1
+what did you tell him,4,18,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/what did you tell him/4
+what did you tell him,3,19,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/what did you tell him/3
+what did you tell him,2,18,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/what did you tell him/2
+what did you tell him,5,19,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/what did you tell him/5
+what do you do,6,36,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/what do you do/6
+what do you do,1,21,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/what do you do/1
+what do you do,4,36,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/what do you do/4
+what do you do,3,37,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/what do you do/3
+what do you do,2,21,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/what do you do/2
+what do you do,5,40,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/what do you do/5
+what do you think,7,40,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/what do you think/7
+what do you think,6,35,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/what do you think/6
+what do you think,1,41,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/what do you think/1
+what do you think,4,30,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/what do you think/4
+what do you think,3,32,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/what do you think/3
+what do you think,2,11,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/what do you think/2
+what do you think,5,40,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/what do you think/5
+what do you want to become,7,26,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/what do you want to become/7
+what do you want to become,6,23,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/what do you want to become/6
+what do you want to become,1,20,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/what do you want to become/1
+what do you want to become,4,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/what do you want to become/4
+what do you want to become,3,24,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/what do you want to become/3
+what do you want to become,2,14,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/what do you want to become/2
+what do you want to become,5,28,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/what do you want to become/5
+what happened,7,21,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/what happened/7
+what happened,6,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/what happened/6
+what happened,4,15,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/what happened/4
+what happened,3,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/what happened/3
+what happened,2,18,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/what happened/2
+what happened,5,21,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/what happened/5
+what have you planned for your career,1,15,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/what have you planned for your career/1
+what have you planned for your career,3,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/what have you planned for your career/3
+what have you planned for your career,2,9,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/what have you planned for your career/2
+what is your phone number,7,59,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/what is your phone number/7
+what is your phone number,6,45,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/what is your phone number/6
+what is your phone number,1,31,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/what is your phone number/1
+what is your phone number,4,56,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/what is your phone number/4
+what is your phone number,3,47,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/what is your phone number/3
+what is your phone number,2,21,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/what is your phone number/2
+what is your phone number,5,54,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/what is your phone number/5
+what you want,7,36,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/what you want/7
+what you want,6,38,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/what you want/6
+what you want,1,41,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/what you want/1
+what you want,4,42,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/what you want/4
+what you want,3,37,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/what you want/3
+what you want,2,11,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/what you want/2
+what you want,5,38,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/what you want/5
+when will the train leave,7,21,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/when will the train leave/7
+when will the train leave,6,20,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/when will the train leave/6
+when will the train leave,1,19,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/when will the train leave/1
+when will the train leave,4,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/when will the train leave/4
+when will the train leave,3,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/when will the train leave/3
+when will the train leave,2,10,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/when will the train leave/2
+when will the train leave,5,20,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/when will the train leave/5
+where are you from,7,48,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/where are you from/7
+where are you from,6,39,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/where are you from/6
+where are you from,1,21,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/where are you from/1
+where are you from,4,38,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/where are you from/4
+where are you from,3,39,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/where are you from/3
+where are you from,2,11,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/where are you from/2
+where are you from,5,38,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/where are you from/5
+which collegeschool are you from,7,19,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/which collegeschool are you from/7
+which collegeschool are you from,6,24,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/which collegeschool are you from/6
+which collegeschool are you from,1,10,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/which collegeschool are you from/1
+which collegeschool are you from,4,18,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/which collegeschool are you from/4
+which collegeschool are you from,3,16,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/which collegeschool are you from/3
+which collegeschool are you from,2,7,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/which collegeschool are you from/2
+which collegeschool are you from,5,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/which collegeschool are you from/5
+who are you,7,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/who are you/7
+who are you,6,18,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/who are you/6
+who are you,1,11,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/who are you/1
+who are you,4,16,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/who are you/4
+who are you,3,17,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/who are you/3
+who are you,2,11,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/who are you/2
+who are you,5,15,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/who are you/5
+why are you angry,7,23,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/why are you angry/7
+why are you angry,6,24,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/why are you angry/6
+why are you angry,1,13,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/why are you angry/1
+why are you angry,4,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/why are you angry/4
+why are you angry,3,20,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/why are you angry/3
+why are you angry,2,13,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/why are you angry/2
+why are you angry,5,23,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/why are you angry/5
+why are you crying,7,24,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/why are you crying/7
+why are you crying,6,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/why are you crying/6
+why are you crying,1,18,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/why are you crying/1
+why are you crying,4,24,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/why are you crying/4
+why are you crying,3,24,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/why are you crying/3
+why are you crying,2,13,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/why are you crying/2
+why are you crying,5,20,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/why are you crying/5
+why are you disappointed,7,20,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/why are you disappointed/7
+why are you disappointed,6,18,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/why are you disappointed/6
+why are you disappointed,1,14,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/why are you disappointed/1
+why are you disappointed,4,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/why are you disappointed/4
+why are you disappointed,3,17,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/why are you disappointed/3
+why are you disappointed,2,14,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/why are you disappointed/2
+why are you disappointed,5,18,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/why are you disappointed/5
+you are bad,7,13,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/you are bad/7
+you are bad,6,16,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/you are bad/6
+you are bad,1,7,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/you are bad/1
+you are bad,4,17,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/you are bad/4
+you are bad,3,16,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/you are bad/3
+you are bad,2,7,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/you are bad/2
+you are bad,5,17,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/you are bad/5
+you are good,7,23,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/you are good/7
+you are good,6,21,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/you are good/6
+you are good,1,16,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/you are good/1
+you are good,4,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/you are good/4
+you are good,3,20,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/you are good/3
+you are good,2,9,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/you are good/2
+you are good,5,21,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/you are good/5
+you are welcome,7,34,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/you are welcome/7
+you are welcome,6,27,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/you are welcome/6
+you are welcome,1,12,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/you are welcome/1
+you are welcome,4,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/you are welcome/4
+you are welcome,3,29,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/you are welcome/3
+you are welcome,2,21,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/you are welcome/2
+you are welcome,5,34,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/you are welcome/5
+you can do it,7,19,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/you can do it/7
+you can do it,6,20,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/you can do it/6
+you can do it,1,18,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/you can do it/1
+you can do it,4,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/you can do it/4
+you can do it,3,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/you can do it/3
+you can do it,2,12,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/you can do it/2
+you can do it,5,22,/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/you can do it/5
+"you do anything, i do not care",7,25,"/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/you do anything, i do not care/7"
+"you do anything, i do not care",6,29,"/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/you do anything, i do not care/6"
+"you do anything, i do not care",1,22,"/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/you do anything, i do not care/1"
+"you do anything, i do not care",3,23,"/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/you do anything, i do not care/3"
+"you do anything, i do not care",2,14,"/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/you do anything, i do not care/2"
+"you do anything, i do not care",5,31,"/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/you do anything, i do not care/5"
+"you need a medicine, take this one",7,47,"/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/you need a medicine, take this one/7"
+"you need a medicine, take this one",6,45,"/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/you need a medicine, take this one/6"
+"you need a medicine, take this one",1,31,"/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/you need a medicine, take this one/1"
+"you need a medicine, take this one",4,48,"/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/you need a medicine, take this one/4"
+"you need a medicine, take this one",3,20,"/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/you need a medicine, take this one/3"
+"you need a medicine, take this one",2,22,"/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/you need a medicine, take this one/2"
+"you need a medicine, take this one",5,63,"/Users/kirankishore/Downloads/sem6/PROJECTS/CV/ISL_CSLRT_Corpus/ISL_CSLRT_Corpus/Frames_Sentence_Level/you need a medicine, take this one/5"

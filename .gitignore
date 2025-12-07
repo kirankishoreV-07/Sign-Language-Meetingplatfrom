@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+*.ipynb
+
+# Data - EXCLUDE ALL LARGE FILES
+data/raw/
+data/processed/
+data/augmented/
+# Keep only metadata and structure
+!data/splits/
+!data/augmented/augmentation_metadata.csv
+
+# Models
+models/checkpoints/*.pth
+models/checkpoints/*.pt
+models/pretrained/*.pth
+models/pretrained/*.pt
+!models/checkpoints/.gitkeep
+!models/pretrained/.gitkeep
+
+# Logs
+logs/*.log
+logs/tensorboard/*
+!logs/.gitkeep
+
+# Results
+results/metrics/*.csv
+results/visualizations/*.png
+results/visualizations/*.jpg
+!results/metrics/.gitkeep
+!results/visualizations/.gitkeep
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Kaggle
+.kaggle/kaggle.json

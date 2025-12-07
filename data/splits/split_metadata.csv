@@ -1,0 +1,98 @@
+sentence,total_signers,train_signers,val_signers,test_signers,train_files,val_files,test_files
+He is going into the room,7,4,1,2,12,3,6
+This place is beautiful,7,4,1,2,12,3,6
+are you free today,7,4,1,2,12,3,6
+are you hiding something,7,4,1,2,12,3,6
+bring water for me,7,4,1,2,12,3,6
+can i help you,7,4,1,2,12,3,6
+can you repeat that please,7,4,1,2,12,3,6
+comb your hair,7,4,1,2,12,3,6
+congratulations,7,4,1,2,12,3,6
+could you please talk slower,7,4,1,2,12,3,6
+do me a favour,7,4,1,2,12,3,6
+do not abuse him,6,4,1,1,12,3,3
+do not be stubborn,6,4,1,1,12,3,3
+do not hurt me,7,4,1,2,12,3,6
+do not make me angry,7,4,1,2,12,3,6
+do not take it to the heart,7,4,1,2,12,3,6
+do not worry,7,4,1,2,12,3,6
+do you need something,6,4,1,1,12,3,3
+go and sleep,7,4,1,2,12,3,6
+had your food,7,4,1,2,12,3,6
+he came by train,7,4,1,2,12,3,6
+he is on the way,6,4,1,1,12,3,3
+he she is my friend,7,4,1,2,12,3,6
+help me,7,4,1,2,12,3,6
+hi how are you,7,4,1,2,12,3,6
+how are things,6,4,1,1,12,3,3
+how can i help you,7,4,1,2,12,3,6
+how can i trust you,7,4,1,2,12,3,6
+how dare you,7,4,1,2,12,3,6
+how old are you,7,4,1,2,12,3,6
+i am (age),6,4,1,1,12,3,3
+i am afraid of that,7,4,1,2,12,3,6
+i am crying,7,4,1,2,12,3,6
+i am feeling bored,7,4,1,2,12,3,6
+i am feeling cold,7,4,1,2,12,3,6
+i am fine. thank you sir,7,4,1,2,12,3,6
+i am hungry,7,4,1,2,12,3,6
+i am in dilemma what to do,7,4,1,2,12,3,6
+i am not really sure,7,4,1,2,12,3,6
+i am really grateful,7,4,1,2,12,3,6
+i am sitting in the class,7,4,1,2,12,3,6
+i am so sorry to hear that,7,4,1,2,12,3,6
+i am suffering from fever,7,4,1,2,12,3,6
+i am tired,7,4,1,2,12,3,6
+i am very happy,6,4,1,1,12,3,3
+i can not help you there,7,4,1,2,12,3,6
+i do not agree,7,4,1,2,12,3,6
+i do not like it,7,4,1,2,12,3,6
+i do not mean it,7,4,1,2,12,3,6
+i enjoyed a lot,7,4,1,2,12,3,6
+i got hurt,7,4,1,2,12,3,6
+i like you i love you,7,4,1,2,12,3,6
+i need water,7,4,1,2,12,3,6
+i promise,7,4,1,2,12,3,6
+i really appreciate it,7,4,1,2,12,3,6
+i somehow got to know about it,7,4,1,2,12,3,6
+i was stopped by some one,7,4,1,2,12,3,6
+it does not make any difference to me,7,4,1,2,12,3,6
+it was nice chatting with you,7,4,1,2,12,3,6
+let him take time,7,4,1,2,12,3,6
+my name is xxxxxxxx,7,4,1,2,12,3,6
+nice to meet you,6,4,1,1,12,3,3
+pour some more water into the glass,7,4,1,2,12,3,6
+prepare the bed,7,4,1,2,12,3,6
+serve the food,7,4,1,2,12,3,6
+shall we go outside,7,4,1,2,12,3,6
+speak softly,7,4,1,2,12,3,6
+take care of yourself,7,4,1,2,12,3,6
+tell me truth,6,4,1,1,12,3,3
+thank you so much,7,4,1,2,12,3,6
+that is so kind of you,7,4,1,2,12,3,6
+try to understand,7,4,1,2,12,3,6
+turn on light turn off light,7,4,1,2,12,3,6
+we are all with you,7,4,1,2,12,3,6
+wear the shirt,7,4,1,2,12,3,6
+what are you doing,7,4,1,2,12,3,6
+what did you tell him,7,4,1,2,12,3,6
+what do you do,6,4,1,1,12,3,3
+what do you think,7,4,1,2,12,3,6
+what do you want to become,7,4,1,2,12,3,6
+what happened,6,4,1,1,12,3,3
+what have you planned for your career,3,1,1,1,3,3,3
+what is your phone number,7,4,1,2,12,3,6
+what you want,7,4,1,2,12,3,6
+when will the train leave,7,4,1,2,12,3,6
+where are you from,7,4,1,2,12,3,6
+which collegeschool are you from,7,4,1,2,12,3,6
+who are you,7,4,1,2,12,3,6
+why are you angry,7,4,1,2,12,3,6
+why are you crying,7,4,1,2,12,3,6
+why are you disappointed,7,4,1,2,12,3,6
+you are bad,7,4,1,2,12,3,6
+you are good,7,4,1,2,12,3,6
+you are welcome,7,4,1,2,12,3,6
+you can do it,7,4,1,2,12,3,6
+"you do anything, i do not care",6,4,1,1,12,3,3
+"you need a medicine, take this one",7,4,1,2,12,3,6

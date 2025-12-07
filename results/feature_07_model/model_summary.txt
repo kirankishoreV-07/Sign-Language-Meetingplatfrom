@@ -1,0 +1,29 @@
+================================================================================
+SIGN LANGUAGE RECOGNITION MODEL ARCHITECTURE
+================================================================================
+
+MODEL CONFIGURATION:
+  Input: (Batch, 5, Time, 115)
+  Output: (Batch, Time', 97)
+  Total Parameters: 6,218,610
+  Trainable Parameters: 6,218,610
+  Model Size: 23.72 MB
+
+ENCODER (ST-GCN):
+  - 10 ST-GCN blocks
+  - Channels: 64 → 128 → 256
+  - Temporal downsampling: 2× at blocks 5 and 8
+  - Graph: 115 nodes, 3 partition strategies
+
+DECODER (LSTM):
+  - 2-layer bidirectional LSTM
+  - Hidden dim: 256
+  - Attention mechanism
+  - Dropout: 0.5
+
+CAPABILITIES:
+  ✓ Forward pass (classification)
+  ✓ Prediction with confidence
+  ✓ Attention weights
+  ✓ CTC loss support
+

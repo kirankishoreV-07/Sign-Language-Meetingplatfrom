@@ -1,0 +1,543 @@
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/He is going into the room/He is going into the room_2_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/He is going into the room/He is going into the room_2_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/He is going into the room/He is going into the room_2_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/He is going into the room/He is going into the room_6_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/He is going into the room/He is going into the room_6_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/He is going into the room/He is going into the room_6_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/This place is beautiful/This place is beautiful_3_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/This place is beautiful/This place is beautiful_3_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/This place is beautiful/This place is beautiful_3_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/This place is beautiful/This place is beautiful_6_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/This place is beautiful/This place is beautiful_6_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/This place is beautiful/This place is beautiful_6_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/are you free today/are you free today_1_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/are you free today/are you free today_1_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/are you free today/are you free today_1_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/are you free today/are you free today_5_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/are you free today/are you free today_5_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/are you free today/are you free today_5_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/are you hiding something/are you hiding something_3_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/are you hiding something/are you hiding something_3_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/are you hiding something/are you hiding something_3_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/are you hiding something/are you hiding something_7_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/are you hiding something/are you hiding something_7_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/are you hiding something/are you hiding something_7_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/bring water for me/bring water for me_1_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/bring water for me/bring water for me_1_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/bring water for me/bring water for me_1_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/bring water for me/bring water for me_4_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/bring water for me/bring water for me_4_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/bring water for me/bring water for me_4_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/can i help you/can i help you_1_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/can i help you/can i help you_1_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/can i help you/can i help you_1_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/can i help you/can i help you_2_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/can i help you/can i help you_2_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/can i help you/can i help you_2_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/can you repeat that please/can you repeat that please_3_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/can you repeat that please/can you repeat that please_3_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/can you repeat that please/can you repeat that please_3_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/can you repeat that please/can you repeat that please_5_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/can you repeat that please/can you repeat that please_5_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/can you repeat that please/can you repeat that please_5_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/comb your hair/comb your hair_3_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/comb your hair/comb your hair_3_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/comb your hair/comb your hair_3_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/comb your hair/comb your hair_6_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/comb your hair/comb your hair_6_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/comb your hair/comb your hair_6_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/congratulations/congratulations_1_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/congratulations/congratulations_1_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/congratulations/congratulations_1_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/congratulations/congratulations_5_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/congratulations/congratulations_5_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/congratulations/congratulations_5_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/could you please talk slower/could you please talk slower_3_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/could you please talk slower/could you please talk slower_3_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/could you please talk slower/could you please talk slower_3_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/could you please talk slower/could you please talk slower_6_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/could you please talk slower/could you please talk slower_6_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/could you please talk slower/could you please talk slower_6_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/do me a favour/do me a favour_1_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/do me a favour/do me a favour_1_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/do me a favour/do me a favour_1_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/do me a favour/do me a favour_5_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/do me a favour/do me a favour_5_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/do me a favour/do me a favour_5_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/do not abuse him/do not abuse him_5_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/do not abuse him/do not abuse him_5_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/do not abuse him/do not abuse him_5_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/do not be stubborn/do not be stubborn_1_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/do not be stubborn/do not be stubborn_1_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/do not be stubborn/do not be stubborn_1_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/do not hurt me/do not hurt me_2_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/do not hurt me/do not hurt me_2_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/do not hurt me/do not hurt me_2_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/do not hurt me/do not hurt me_4_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/do not hurt me/do not hurt me_4_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/do not hurt me/do not hurt me_4_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/do not make me angry/do not make me angry_3_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/do not make me angry/do not make me angry_3_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/do not make me angry/do not make me angry_3_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/do not make me angry/do not make me angry_6_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/do not make me angry/do not make me angry_6_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/do not make me angry/do not make me angry_6_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/do not take it to the heart/do not take it to the heart_1_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/do not take it to the heart/do not take it to the heart_1_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/do not take it to the heart/do not take it to the heart_1_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/do not take it to the heart/do not take it to the heart_5_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/do not take it to the heart/do not take it to the heart_5_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/do not take it to the heart/do not take it to the heart_5_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/do not worry/do not worry_1_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/do not worry/do not worry_1_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/do not worry/do not worry_1_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/do not worry/do not worry_7_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/do not worry/do not worry_7_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/do not worry/do not worry_7_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/do you need something/do you need something_7_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/do you need something/do you need something_7_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/do you need something/do you need something_7_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/go and sleep/go and sleep_3_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/go and sleep/go and sleep_3_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/go and sleep/go and sleep_3_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/go and sleep/go and sleep_7_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/go and sleep/go and sleep_7_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/go and sleep/go and sleep_7_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/had your food/had your food_2_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/had your food/had your food_2_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/had your food/had your food_2_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/had your food/had your food_3_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/had your food/had your food_3_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/had your food/had your food_3_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/he came by train/he came by train_3_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/he came by train/he came by train_3_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/he came by train/he came by train_3_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/he came by train/he came by train_7_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/he came by train/he came by train_7_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/he came by train/he came by train_7_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/he is on the way/he is on the way_3_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/he is on the way/he is on the way_3_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/he is on the way/he is on the way_3_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/he she is my friend/he she is my friend_2_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/he she is my friend/he she is my friend_2_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/he she is my friend/he she is my friend_2_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/he she is my friend/he she is my friend_7_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/he she is my friend/he she is my friend_7_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/he she is my friend/he she is my friend_7_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/help me/help me_1_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/help me/help me_1_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/help me/help me_1_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/help me/help me_6_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/help me/help me_6_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/help me/help me_6_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/hi how are you/hi how are you_2_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/hi how are you/hi how are you_2_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/hi how are you/hi how are you_2_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/hi how are you/hi how are you_5_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/hi how are you/hi how are you_5_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/hi how are you/hi how are you_5_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/how are things/how are things_3_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/how are things/how are things_3_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/how are things/how are things_3_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/how can i help you/how can i help you_4_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/how can i help you/how can i help you_4_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/how can i help you/how can i help you_4_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/how can i help you/how can i help you_5_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/how can i help you/how can i help you_5_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/how can i help you/how can i help you_5_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/how can i trust you/how can i trust you_3_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/how can i trust you/how can i trust you_3_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/how can i trust you/how can i trust you_3_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/how can i trust you/how can i trust you_6_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/how can i trust you/how can i trust you_6_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/how can i trust you/how can i trust you_6_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/how dare you/how dare you_4_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/how dare you/how dare you_4_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/how dare you/how dare you_4_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/how dare you/how dare you_7_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/how dare you/how dare you_7_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/how dare you/how dare you_7_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/how old are you/how old are you_2_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/how old are you/how old are you_2_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/how old are you/how old are you_2_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/how old are you/how old are you_3_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/how old are you/how old are you_3_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/how old are you/how old are you_3_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i am (age)/i am (age)_1_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i am (age)/i am (age)_1_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i am (age)/i am (age)_1_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i am afraid of that/i am afraid of that_1_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i am afraid of that/i am afraid of that_1_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i am afraid of that/i am afraid of that_1_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i am afraid of that/i am afraid of that_3_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i am afraid of that/i am afraid of that_3_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i am afraid of that/i am afraid of that_3_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i am crying/i am crying_5_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i am crying/i am crying_5_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i am crying/i am crying_5_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i am crying/i am crying_7_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i am crying/i am crying_7_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i am crying/i am crying_7_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i am feeling bored/i am feeling bored_4_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i am feeling bored/i am feeling bored_4_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i am feeling bored/i am feeling bored_4_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i am feeling bored/i am feeling bored_5_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i am feeling bored/i am feeling bored_5_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i am feeling bored/i am feeling bored_5_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i am feeling cold/i am feeling cold_1_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i am feeling cold/i am feeling cold_1_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i am feeling cold/i am feeling cold_1_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i am feeling cold/i am feeling cold_6_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i am feeling cold/i am feeling cold_6_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i am feeling cold/i am feeling cold_6_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i am fine. thank you sir/i am fine. thank you sir_1_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i am fine. thank you sir/i am fine. thank you sir_1_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i am fine. thank you sir/i am fine. thank you sir_1_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i am fine. thank you sir/i am fine. thank you sir_7_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i am fine. thank you sir/i am fine. thank you sir_7_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i am fine. thank you sir/i am fine. thank you sir_7_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i am hungry/i am hungry_4_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i am hungry/i am hungry_4_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i am hungry/i am hungry_4_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i am hungry/i am hungry_6_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i am hungry/i am hungry_6_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i am hungry/i am hungry_6_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i am in dilemma what to do/i am in dilemma what to do_5_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i am in dilemma what to do/i am in dilemma what to do_5_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i am in dilemma what to do/i am in dilemma what to do_5_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i am in dilemma what to do/i am in dilemma what to do_6_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i am in dilemma what to do/i am in dilemma what to do_6_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i am in dilemma what to do/i am in dilemma what to do_6_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i am not really sure/i am not really sure_3_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i am not really sure/i am not really sure_3_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i am not really sure/i am not really sure_3_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i am not really sure/i am not really sure_5_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i am not really sure/i am not really sure_5_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i am not really sure/i am not really sure_5_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i am really grateful/i am really grateful_1_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i am really grateful/i am really grateful_1_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i am really grateful/i am really grateful_1_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i am really grateful/i am really grateful_4_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i am really grateful/i am really grateful_4_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i am really grateful/i am really grateful_4_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i am sitting in the class/i am sitting in the class_2_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i am sitting in the class/i am sitting in the class_2_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i am sitting in the class/i am sitting in the class_2_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i am sitting in the class/i am sitting in the class_3_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i am sitting in the class/i am sitting in the class_3_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i am sitting in the class/i am sitting in the class_3_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i am so sorry to hear that/i am so sorry to hear that_2_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i am so sorry to hear that/i am so sorry to hear that_2_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i am so sorry to hear that/i am so sorry to hear that_2_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i am so sorry to hear that/i am so sorry to hear that_7_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i am so sorry to hear that/i am so sorry to hear that_7_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i am so sorry to hear that/i am so sorry to hear that_7_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i am suffering from fever/i am suffering from fever_3_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i am suffering from fever/i am suffering from fever_3_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i am suffering from fever/i am suffering from fever_3_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i am suffering from fever/i am suffering from fever_6_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i am suffering from fever/i am suffering from fever_6_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i am suffering from fever/i am suffering from fever_6_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i am tired/i am tired_1_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i am tired/i am tired_1_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i am tired/i am tired_1_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i am tired/i am tired_4_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i am tired/i am tired_4_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i am tired/i am tired_4_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i am very happy/i am very happy_1_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i am very happy/i am very happy_1_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i am very happy/i am very happy_1_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i can not help you there/i can not help you there_2_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i can not help you there/i can not help you there_2_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i can not help you there/i can not help you there_2_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i can not help you there/i can not help you there_5_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i can not help you there/i can not help you there_5_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i can not help you there/i can not help you there_5_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i do not agree/i do not agree_3_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i do not agree/i do not agree_3_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i do not agree/i do not agree_3_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i do not agree/i do not agree_5_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i do not agree/i do not agree_5_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i do not agree/i do not agree_5_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i do not like it/i do not like it_1_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i do not like it/i do not like it_1_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i do not like it/i do not like it_1_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i do not like it/i do not like it_6_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i do not like it/i do not like it_6_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i do not like it/i do not like it_6_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i do not mean it/i do not mean it_3_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i do not mean it/i do not mean it_3_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i do not mean it/i do not mean it_3_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i do not mean it/i do not mean it_5_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i do not mean it/i do not mean it_5_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i do not mean it/i do not mean it_5_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i enjoyed a lot/i enjoyed a lot_1_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i enjoyed a lot/i enjoyed a lot_1_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i enjoyed a lot/i enjoyed a lot_1_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i enjoyed a lot/i enjoyed a lot_5_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i enjoyed a lot/i enjoyed a lot_5_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i enjoyed a lot/i enjoyed a lot_5_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i got hurt/i got hurt_5_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i got hurt/i got hurt_5_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i got hurt/i got hurt_5_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i got hurt/i got hurt_7_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i got hurt/i got hurt_7_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i got hurt/i got hurt_7_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i like you i love you/i like you i love you_3_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i like you i love you/i like you i love you_3_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i like you i love you/i like you i love you_3_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i like you i love you/i like you i love you_6_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i like you i love you/i like you i love you_6_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i like you i love you/i like you i love you_6_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i need water/i need water_1_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i need water/i need water_1_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i need water/i need water_1_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i need water/i need water_6_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i need water/i need water_6_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i need water/i need water_6_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i promise/i promise_1_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i promise/i promise_1_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i promise/i promise_1_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i promise/i promise_7_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i promise/i promise_7_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i promise/i promise_7_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i really appreciate it/i really appreciate it_4_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i really appreciate it/i really appreciate it_4_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i really appreciate it/i really appreciate it_4_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i really appreciate it/i really appreciate it_6_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i really appreciate it/i really appreciate it_6_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i really appreciate it/i really appreciate it_6_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i somehow got to know about it/i somehow got to know about it_3_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i somehow got to know about it/i somehow got to know about it_3_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i somehow got to know about it/i somehow got to know about it_3_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i somehow got to know about it/i somehow got to know about it_5_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i somehow got to know about it/i somehow got to know about it_5_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i somehow got to know about it/i somehow got to know about it_5_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i was stopped by some one/i was stopped by some one_1_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i was stopped by some one/i was stopped by some one_1_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i was stopped by some one/i was stopped by some one_1_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i was stopped by some one/i was stopped by some one_5_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i was stopped by some one/i was stopped by some one_5_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/i was stopped by some one/i was stopped by some one_5_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/it does not make any difference to me/it does not make any difference to me_1_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/it does not make any difference to me/it does not make any difference to me_1_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/it does not make any difference to me/it does not make any difference to me_1_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/it does not make any difference to me/it does not make any difference to me_2_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/it does not make any difference to me/it does not make any difference to me_2_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/it does not make any difference to me/it does not make any difference to me_2_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/it was nice chatting with you/it was nice chatting with you_1_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/it was nice chatting with you/it was nice chatting with you_1_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/it was nice chatting with you/it was nice chatting with you_1_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/it was nice chatting with you/it was nice chatting with you_7_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/it was nice chatting with you/it was nice chatting with you_7_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/it was nice chatting with you/it was nice chatting with you_7_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/let him take time/let him take time_1_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/let him take time/let him take time_1_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/let him take time/let him take time_1_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/let him take time/let him take time_4_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/let him take time/let him take time_4_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/let him take time/let him take time_4_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/my name is xxxxxxxx/my name is xxxxxxxx_6_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/my name is xxxxxxxx/my name is xxxxxxxx_6_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/my name is xxxxxxxx/my name is xxxxxxxx_6_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/my name is xxxxxxxx/my name is xxxxxxxx_7_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/my name is xxxxxxxx/my name is xxxxxxxx_7_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/my name is xxxxxxxx/my name is xxxxxxxx_7_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/nice to meet you/nice to meet you_5_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/nice to meet you/nice to meet you_5_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/nice to meet you/nice to meet you_5_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/pour some more water into the glass/pour some more water into the glass_2_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/pour some more water into the glass/pour some more water into the glass_2_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/pour some more water into the glass/pour some more water into the glass_2_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/pour some more water into the glass/pour some more water into the glass_3_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/pour some more water into the glass/pour some more water into the glass_3_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/pour some more water into the glass/pour some more water into the glass_3_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/prepare the bed/prepare the bed_5_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/prepare the bed/prepare the bed_5_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/prepare the bed/prepare the bed_5_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/prepare the bed/prepare the bed_6_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/prepare the bed/prepare the bed_6_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/prepare the bed/prepare the bed_6_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/serve the food/serve the food_1_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/serve the food/serve the food_1_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/serve the food/serve the food_1_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/serve the food/serve the food_2_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/serve the food/serve the food_2_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/serve the food/serve the food_2_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/shall we go outside/shall we go outside_1_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/shall we go outside/shall we go outside_1_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/shall we go outside/shall we go outside_1_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/shall we go outside/shall we go outside_3_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/shall we go outside/shall we go outside_3_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/shall we go outside/shall we go outside_3_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/speak softly/speak softly_1_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/speak softly/speak softly_1_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/speak softly/speak softly_1_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/speak softly/speak softly_2_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/speak softly/speak softly_2_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/speak softly/speak softly_2_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/take care of yourself/take care of yourself_3_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/take care of yourself/take care of yourself_3_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/take care of yourself/take care of yourself_3_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/take care of yourself/take care of yourself_4_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/take care of yourself/take care of yourself_4_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/take care of yourself/take care of yourself_4_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/tell me truth/tell me truth_5_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/tell me truth/tell me truth_5_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/tell me truth/tell me truth_5_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/thank you so much/thank you so much_1_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/thank you so much/thank you so much_1_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/thank you so much/thank you so much_1_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/thank you so much/thank you so much_7_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/thank you so much/thank you so much_7_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/thank you so much/thank you so much_7_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/that is so kind of you/that is so kind of you_1_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/that is so kind of you/that is so kind of you_1_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/that is so kind of you/that is so kind of you_1_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/that is so kind of you/that is so kind of you_2_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/that is so kind of you/that is so kind of you_2_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/that is so kind of you/that is so kind of you_2_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/try to understand/try to understand_3_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/try to understand/try to understand_3_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/try to understand/try to understand_3_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/try to understand/try to understand_5_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/try to understand/try to understand_5_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/try to understand/try to understand_5_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/turn on light turn off light/turn on light turn off light_2_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/turn on light turn off light/turn on light turn off light_2_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/turn on light turn off light/turn on light turn off light_2_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/turn on light turn off light/turn on light turn off light_6_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/turn on light turn off light/turn on light turn off light_6_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/turn on light turn off light/turn on light turn off light_6_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/we are all with you/we are all with you_6_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/we are all with you/we are all with you_6_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/we are all with you/we are all with you_6_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/we are all with you/we are all with you_7_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/we are all with you/we are all with you_7_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/we are all with you/we are all with you_7_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/wear the shirt/wear the shirt_3_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/wear the shirt/wear the shirt_3_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/wear the shirt/wear the shirt_3_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/wear the shirt/wear the shirt_6_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/wear the shirt/wear the shirt_6_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/wear the shirt/wear the shirt_6_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/what are you doing/what are you doing_3_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/what are you doing/what are you doing_3_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/what are you doing/what are you doing_3_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/what are you doing/what are you doing_5_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/what are you doing/what are you doing_5_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/what are you doing/what are you doing_5_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/what did you tell him/what did you tell him_2_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/what did you tell him/what did you tell him_2_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/what did you tell him/what did you tell him_2_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/what did you tell him/what did you tell him_7_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/what did you tell him/what did you tell him_7_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/what did you tell him/what did you tell him_7_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/what do you do/what do you do_3_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/what do you do/what do you do_3_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/what do you do/what do you do_3_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/what do you think/what do you think_1_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/what do you think/what do you think_1_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/what do you think/what do you think_1_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/what do you think/what do you think_4_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/what do you think/what do you think_4_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/what do you think/what do you think_4_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/what do you want to become/what do you want to become_1_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/what do you want to become/what do you want to become_1_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/what do you want to become/what do you want to become_1_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/what do you want to become/what do you want to become_3_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/what do you want to become/what do you want to become_3_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/what do you want to become/what do you want to become_3_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/what happened/what happened_4_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/what happened/what happened_4_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/what happened/what happened_4_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/what have you planned for your career/what have you planned for your career_3_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/what have you planned for your career/what have you planned for your career_3_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/what have you planned for your career/what have you planned for your career_3_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/what is your phone number/what is your phone number_3_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/what is your phone number/what is your phone number_3_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/what is your phone number/what is your phone number_3_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/what is your phone number/what is your phone number_6_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/what is your phone number/what is your phone number_6_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/what is your phone number/what is your phone number_6_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/what you want/what you want_5_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/what you want/what you want_5_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/what you want/what you want_5_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/what you want/what you want_7_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/what you want/what you want_7_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/what you want/what you want_7_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/when will the train leave/when will the train leave_4_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/when will the train leave/when will the train leave_4_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/when will the train leave/when will the train leave_4_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/when will the train leave/when will the train leave_5_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/when will the train leave/when will the train leave_5_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/when will the train leave/when will the train leave_5_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/where are you from/where are you from_5_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/where are you from/where are you from_5_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/where are you from/where are you from_5_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/where are you from/where are you from_7_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/where are you from/where are you from_7_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/where are you from/where are you from_7_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/which collegeschool are you from/which collegeschool are you from_2_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/which collegeschool are you from/which collegeschool are you from_2_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/which collegeschool are you from/which collegeschool are you from_2_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/which collegeschool are you from/which collegeschool are you from_4_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/which collegeschool are you from/which collegeschool are you from_4_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/which collegeschool are you from/which collegeschool are you from_4_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/who are you/who are you_4_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/who are you/who are you_4_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/who are you/who are you_4_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/who are you/who are you_5_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/who are you/who are you_5_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/who are you/who are you_5_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/why are you angry/why are you angry_4_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/why are you angry/why are you angry_4_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/why are you angry/why are you angry_4_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/why are you angry/why are you angry_5_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/why are you angry/why are you angry_5_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/why are you angry/why are you angry_5_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/why are you crying/why are you crying_1_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/why are you crying/why are you crying_1_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/why are you crying/why are you crying_1_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/why are you crying/why are you crying_4_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/why are you crying/why are you crying_4_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/why are you crying/why are you crying_4_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/why are you disappointed/why are you disappointed_2_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/why are you disappointed/why are you disappointed_2_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/why are you disappointed/why are you disappointed_2_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/why are you disappointed/why are you disappointed_4_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/why are you disappointed/why are you disappointed_4_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/why are you disappointed/why are you disappointed_4_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/you are bad/you are bad_3_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/you are bad/you are bad_3_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/you are bad/you are bad_3_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/you are bad/you are bad_5_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/you are bad/you are bad_5_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/you are bad/you are bad_5_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/you are good/you are good_3_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/you are good/you are good_3_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/you are good/you are good_3_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/you are good/you are good_6_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/you are good/you are good_6_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/you are good/you are good_6_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/you are welcome/you are welcome_5_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/you are welcome/you are welcome_5_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/you are welcome/you are welcome_5_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/you are welcome/you are welcome_6_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/you are welcome/you are welcome_6_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/you are welcome/you are welcome_6_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/you can do it/you can do it_1_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/you can do it/you can do it_1_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/you can do it/you can do it_1_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/you can do it/you can do it_2_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/you can do it/you can do it_2_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/you can do it/you can do it_2_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/you do anything, i do not care/you do anything, i do not care_3_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/you do anything, i do not care/you do anything, i do not care_3_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/you do anything, i do not care/you do anything, i do not care_3_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/you need a medicine, take this one/you need a medicine, take this one_1_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/you need a medicine, take this one/you need a medicine, take this one_1_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/you need a medicine, take this one/you need a medicine, take this one_1_aug2.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/you need a medicine, take this one/you need a medicine, take this one_5_aug0.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/you need a medicine, take this one/you need a medicine, take this one_5_aug1.npz
+/Users/kirankishore/Downloads/sem6/PROJECTS/CV/data/augmented/you need a medicine, take this one/you need a medicine, take this one_5_aug2.npz
